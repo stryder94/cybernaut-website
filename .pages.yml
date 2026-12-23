@@ -1,0 +1,50 @@
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: src/pages/articles
+    fields:
+      - name: layout
+        type: string
+      - name: title
+        type: string
+      - name: description
+        type: text
+      - name: pubDate
+        type: date
+      - name: author
+        type: string
+      - name: draft
+        type: boolean
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/pages/posts
+    fields:
+      - name: layout
+        type: string
+      - name: title
+        type: string
+      - name: pubDate
+        type: date
+      - name: description
+        type: text
+      - name: author
+        type: string
+      - name: image
+        type: object
+        fields:
+          - name: url
+            type: string
+          - name: alt
+            type: string
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
