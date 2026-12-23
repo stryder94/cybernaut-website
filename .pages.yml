@@ -37,6 +37,9 @@ content:
         type: date
       - name: description
         type: text
+      - name: heroImage
+        label: Featured Image
+        type: image
       - name: author
         type: string
       - name: image
