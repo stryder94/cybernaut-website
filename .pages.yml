@@ -26,7 +26,10 @@ content:
         type: string
         list: true
       - name: body
+        label: Article Content
         type: rich-text
+        options:
+          path: public/uploads
   - name: posts
     label: Posts
     type: collection
