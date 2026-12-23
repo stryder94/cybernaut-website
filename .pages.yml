@@ -13,6 +13,9 @@ content:
         type: string
       - name: description
         type: text
+      - name: heroImage
+        label: Fetured Image
+        type: image
       - name: pubDate
         type: date
       - name: author
